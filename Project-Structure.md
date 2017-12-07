@@ -1,4 +1,3 @@
-# Project structure
 ```
 ├── MaintainNotes
 ├── README.md
@@ -14,6 +13,7 @@
 │   └── vim
 └── script
     ├── arch-*.sh
-    ├── core-*.sh
-    └── darwin-*.sh
+    ├── darwin-*.sh
+    ├── ubuntu-*.sh
+    └── core-*.sh
 ```
