@@ -49,5 +49,6 @@ Read these articles:
 # for Archlinux setup
 refer to this link: http://www.jianshu.com/p/db4b9bb05939
 
-# grub themes
- - edit /etc/default/grub
+# grub
+ - themes: edit /etc/default/grub
+ - dual boot: sudo os-prober
